@@ -4,3 +4,5 @@
 
 [Commands](https://github.com/Vxrpenter/Itemcustomizer/wiki/Commands) - All Commands
 
+[Config](https://github.com/Vxrpenter/Itemcustomizer/wiki/Config)
+
