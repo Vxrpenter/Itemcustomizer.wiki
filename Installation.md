@@ -1,5 +1,5 @@
 ## Installation
-1. Donwload the newest version of Itemcustomizer and make sure that it supports your version
+1. Download the newest version of Itemcustomizer and make sure that it supports your version
 2. Put the file in your plugins folder
 3. Reload/Restart your server
 
