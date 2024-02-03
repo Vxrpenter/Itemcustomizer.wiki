@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="logo" src="https://github.com/Vxrpenter/Itemcustomizer/assets/110356385/80eec3cd-74a6-4173-bae9-cfc26d17478d">
+  <img alt="logo" src="https://github.com/Vxrpenter/Itemcustomizer/assets/110356385/8e938d79-26a0-45f7-b830-5ec5dbc70bfe">
 </div>
 
 ---
