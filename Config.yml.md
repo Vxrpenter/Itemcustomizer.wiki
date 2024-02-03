@@ -1,4 +1,3 @@
-# Config Options
 ## Settings
 > Some settings you can make in the config
 
