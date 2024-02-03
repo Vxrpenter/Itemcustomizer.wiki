@@ -1,4 +1,8 @@
-## Commands
+<div align="center">
+  <img alt="logo" src="https://github.com/Vxrpenter/Itemcustomizer/assets/110356385/330d5766-fbe6-4f27-a0ed-34977646d50c">
+</div>
+
+---
 
 | Command | Aliases| Permission | Description|
 | --- | --- | --- | --- |
