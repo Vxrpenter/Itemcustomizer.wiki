@@ -1,4 +1,9 @@
-## Installation
+<div align="center">
+  <img alt="logo" src="https://github.com/Vxrpenter/Itemcustomizer/assets/110356385/cebac18b-cbc1-4a47-b214-254c6e3367e1">
+</div>
+
+---
+
 1. Download the newest version of Itemcustomizer and make sure that it supports your version
 2. Put the file in your plugins folder
 3. Reload/Restart your server
