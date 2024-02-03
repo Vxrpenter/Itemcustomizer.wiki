@@ -1,3 +1,10 @@
+<div align="center">
+  <img alt="logo" src="https://github.com/Vxrpenter/Itemcustomizer/assets/110356385/de2b30d6-6b00-4536-a804-7b85e65180b3">
+</div>
+
+---
+
+
 ## Settings
 > Some settings you can make in the config
 
